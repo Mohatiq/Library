@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Project: Library</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Bookshelf</h1>
+  <button class="add-button">+</button>
+
+ <div class="form">
+  <form id="bookForm">
+    <!--title-->
+    <label for="book">Book title:</label>
+    <input type="text" id="book" name="book">
+    <br><br>
+    <!--Author-->
+    <label for="author">Author:</label>
+    <input type="text" id="author" name="author">
+    <br><br>
+    <!--Number of pages-->
+    <label for="number-of-pages">Number of pages:</label>
+    <input type="number" id="number-of-pages" name="number-of-pages">
+    <br><br>
+    <!--reading checkboox-->
+    <label type="read">Have you read the book?</label>
+    <input type="checkbox" id="read" name="read">
+    <br><br>
+    <button type="submit">SUBMIT</button>
+  </form>
+ </div>
+
+  <div id="display"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
